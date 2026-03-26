@@ -1,2 +1,6 @@
 Bozza 1: Idea iniziale 
+<<<<<<< HEAD
 Bozza 1: versione modificata su develop 
+=======
+Bozza 2: Seconda idea 
+>>>>>>> feature/bozza2
